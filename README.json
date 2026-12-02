@@ -42,7 +42,7 @@
                 "open_issues": 0,
                 "owner": "zach22-1999",
                 "repo": "amazon-skills",
-                "stars": 276,
+                "stars": 277,
                 "topics": [
                   "agent-skills",
                   "amazon-fba",
@@ -75,7 +75,7 @@
                 "open_issues": 0,
                 "owner": "zach22-1999",
                 "repo": "amazon-skills",
-                "stars": 276,
+                "stars": 277,
                 "topics": [
                   "agent-skills",
                   "amazon-fba",
@@ -321,7 +321,7 @@
                 "open_issues": 0,
                 "owner": "zach22-1999",
                 "repo": "amazon-skills",
-                "stars": 276,
+                "stars": 277,
                 "topics": [
                   "agent-skills",
                   "amazon-fba",
@@ -433,7 +433,7 @@
                 "open_issues": 2,
                 "owner": "liangdabiao",
                 "repo": "ecom-details-image",
-                "stars": 1941,
+                "stars": 1954,
                 "topics": [
                   "agent-skill",
                   "agent-skills",
@@ -564,7 +564,7 @@
                 "open_issues": 0,
                 "owner": "zach22-1999",
                 "repo": "amazon-skills",
-                "stars": 276,
+                "stars": 277,
                 "topics": [
                   "agent-skills",
                   "amazon-fba",
@@ -597,7 +597,7 @@
                 "open_issues": 0,
                 "owner": "luotwo",
                 "repo": "BSC-amazon-advertising-strategy",
-                "stars": 27,
+                "stars": 28,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:43:25.462Z"
@@ -683,11 +683,11 @@
                 "id": 1061953414,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-16T14:22:50Z",
-                "open_issues": 1599,
+                "last_commit": "2026-12-01T23:11:29Z",
+                "open_issues": 1603,
                 "owner": "anthropics",
                 "repo": "skills",
-                "stars": 202689,
+                "stars": 203252,
                 "topics": [
                   "agent-skills"
                 ]
@@ -706,11 +706,11 @@
                 "id": 911256711,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T15:57:45Z",
-                "open_issues": 277,
+                "last_commit": "2026-12-01T21:25:03Z",
+                "open_issues": 283,
                 "owner": "apify",
                 "repo": "apify-mcp-server",
-                "stars": 18562,
+                "stars": 18826,
                 "topics": [
                   "agents",
                   "ai",
@@ -732,11 +732,11 @@
                 "id": 899407931,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T15:32:09Z",
-                "open_issues": 198,
+                "last_commit": "2026-12-01T20:51:30Z",
+                "open_issues": 200,
                 "owner": "firecrawl",
                 "repo": "firecrawl-mcp-server",
-                "stars": 7957,
+                "stars": 7970,
                 "topics": [
                   "batch-processing",
                   "claude",
@@ -769,8 +769,8 @@
                 "id": 966718614,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T11:22:12Z",
-                "open_issues": 25,
+                "last_commit": "2026-12-01T11:47:07Z",
+                "open_issues": 17,
                 "owner": "brightdata",
                 "repo": "brightdata-mcp",
                 "stars": 2741,
@@ -808,10 +808,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-18T12:15:06Z",
-                "open_issues": 63,
+                "open_issues": 64,
                 "owner": "tavily-ai",
                 "repo": "tavily-mcp",
-                "stars": 2508,
+                "stars": 2510,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:43:25.462Z"
@@ -832,7 +832,7 @@
                 "open_issues": 0,
                 "owner": "zach22-1999",
                 "repo": "amazon-skills",
-                "stars": 276,
+                "stars": 277,
                 "topics": [
                   "agent-skills",
                   "amazon-fba",
@@ -895,11 +895,11 @@
                 "id": 1061953414,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-16T14:22:50Z",
-                "open_issues": 1599,
+                "last_commit": "2026-12-01T23:11:29Z",
+                "open_issues": 1603,
                 "owner": "anthropics",
                 "repo": "skills",
-                "stars": 202689,
+                "stars": 203252,
                 "topics": [
                   "agent-skills"
                 ]
@@ -925,11 +925,11 @@
                 "id": 1061953414,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-16T14:22:50Z",
-                "open_issues": 1599,
+                "last_commit": "2026-12-01T23:11:29Z",
+                "open_issues": 1603,
                 "owner": "anthropics",
                 "repo": "skills",
-                "stars": 202689,
+                "stars": 203252,
                 "topics": [
                   "agent-skills"
                 ]
@@ -952,7 +952,7 @@
                 "open_issues": 400,
                 "owner": "anthropics",
                 "repo": "claude-cookbooks",
-                "stars": 55446,
+                "stars": 55524,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:43:25.462Z"
@@ -982,11 +982,11 @@
                 "id": 1061953414,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-16T14:22:50Z",
-                "open_issues": 1599,
+                "last_commit": "2026-12-01T23:11:29Z",
+                "open_issues": 1603,
                 "owner": "anthropics",
                 "repo": "skills",
-                "stars": 202689,
+                "stars": 203252,
                 "topics": [
                   "agent-skills"
                 ]
@@ -1009,7 +1009,7 @@
                 "open_issues": 400,
                 "owner": "anthropics",
                 "repo": "claude-cookbooks",
-                "stars": 55446,
+                "stars": 55524,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:43:25.462Z"
@@ -1033,11 +1033,11 @@
                 "id": 896335270,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-11-30T09:32:12Z",
-                "open_issues": 5777,
+                "last_commit": "2026-12-01T18:09:37Z",
+                "open_issues": 5916,
                 "owner": "punkpeye",
                 "repo": "awesome-mcp-servers",
-                "stars": 98666,
+                "stars": 98708,
                 "topics": [
                   "ai",
                   "mcp"
@@ -1058,10 +1058,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-09-18T07:16:11Z",
-                "open_issues": 1941,
+                "open_issues": 1945,
                 "owner": "ComposioHQ",
                 "repo": "awesome-claude-skills",
-                "stars": 80693,
+                "stars": 80801,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -1094,7 +1094,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T17:28:20.536Z",
+    "last_updated": "2026-12-02T00:27:11.091Z",
     "original_repository_info": {
       "archived": false,
       "description": "亚马逊跨境电商场景下的 Claude / AI Agent Skills 合集（中文优先，聚焦 Amazon 出海 + 1688 供货上游）",
@@ -1106,7 +1106,7 @@
       "open_issues": 2,
       "owner": "hikari0511",
       "repo": "awesome-amazon-ec-skills",
-      "stars": 274,
+      "stars": 276,
       "topics": [
         "ai-agent",
         "alibaba-1688",
